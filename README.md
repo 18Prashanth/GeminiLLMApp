@@ -65,4 +65,8 @@ GOOGLE_API_KEY="your_api_key_here"
 
 Open your browser at http://localhost:8501/ (for Streamlit) or the designated port.
 
-Enter a prompt and witness the LLM-generated respons
+## 💡 Author
+
+Prashanth Gowda A S
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/prashanthgowdaas/)
